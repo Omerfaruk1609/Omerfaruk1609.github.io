@@ -1,2 +1,2 @@
-# Omerfaruk1609.github.io
-Omerfaruk1609 HomePage
+# ADS 352 Dersi
+Ders için örnek site oluşturma reposudur.
