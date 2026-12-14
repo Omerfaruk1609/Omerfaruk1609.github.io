@@ -1,36 +1,3056 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ömer Faruk Kara — Bilgisayar mühendisliği öğrencisi. Yazılım, yapay zekâ ve oyun geliştirme üzerine kişisel portfolyo.">
-<meta name="theme-color" content="#f5f3ec">
-<title>Örnek Sitesi</title>
-<style>
-:root{--paper:#f5f3ec;--ink:#202821;--muted:#697065;--line:#d8dcd0;--green:#285c43;--lime:#d9ed9a;--white:#fffef9}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--green);outline-offset:7px}::selection{background:var(--lime)}.wrap{max-width:1180px;margin:auto;padding:0 40px}header{border-bottom:1px solid var(--line)}nav{min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:flex;align-items:center;gap:11px;font-weight:750;font-size:17px;letter-spacing:-.5px}.logo span{display:grid;place-items:center;background:var(--ink);color:var(--paper);height:34px;width:34px;border-radius:50%;font-size:12px;letter-spacing:0}.links{display:flex;gap:29px;font-size:13px}.links a{padding:8px 0}.links a:hover{color:var(--green)}.nav-note{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:8px}.dot{width:7px;height:7px;background:#54844b;border-radius:50%;display:inline-block}.hero{display:grid;grid-template-columns:1.28fr 1fr;gap:48px;align-items:center;padding:83px 0 70px}.eyebrow{font-family:monospace;font-size:11px;letter-spacing:1.9px;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';height:1px;width:24px;background:currentColor}h1{font-size:clamp(48px,5.8vw,78px);line-height:1.04;letter-spacing:-5px;font-weight:500;margin:30px 0 25px}h1 em{font-family:Georgia,serif;font-weight:400;color:var(--green)}.intro{max-width:410px;font-size:15px;line-height:1.9;color:var(--muted)}.actions{display:flex;align-items:center;gap:26px;margin-top:32px}.button{background:var(--ink);color:var(--white);padding:16px 21px;border-radius:5px;font-size:12px;display:inline-flex;gap:26px;align-items:center;transition:background .2s,transform .2s}.button:hover{background:var(--green);transform:translateY(-2px)}.text-link{font-size:12px;border-bottom:1px solid var(--line);padding:9px 0}.hero-foot{margin-top:46px;display:flex;gap:20px;color:var(--muted);font-size:10px;font-family:monospace}.visual{position:relative;height:425px;background:#e7eadf;border:1px solid #d9dfcf;border-radius:160px 160px 8px 8px;overflow:hidden;display:grid;place-items:center}.visual:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#5670440d 1px,transparent 1px),linear-gradient(90deg,#5670440d 1px,transparent 1px);background-size:28px 28px}.orbit{position:absolute;width:310px;height:310px;border:1px solid #a4b29c;border-radius:50%;transform:rotate(-25deg) scaleY(.55)}.orbit.two{transform:rotate(45deg) scaleY(.55)}.orbit.three{transform:rotate(105deg) scaleY(.55)}.core{height:150px;width:150px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#b7d19a,#5f8055 44%,#203f2c 85%);box-shadow:16px 27px 38px #29472e30,inset -10px -15px 25px #15392150;position:relative}.spark{position:absolute;width:13px;height:13px;border-radius:50%;background:var(--green);top:117px;right:85px;box-shadow:0 0 0 7px #e7eadf}.visual-label{position:absolute;bottom:25px;left:25px;right:25px;display:flex;justify-content:space-between;font-family:monospace;font-size:10px;color:#52634e}.floating{position:absolute;top:39px;left:27px;background:var(--white);border:1px solid #d6dece;border-radius:5px;padding:11px 14px;font-family:monospace;font-size:10px;transform:rotate(-5deg)}.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:15px;font-size:11px;color:var(--muted)}.strip strong{font-size:12px;color:var(--ink);font-weight:500}.strip i{font-style:normal;color:#8d9b7a}section{padding:67px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.section-head h2{font-size:32px;letter-spacing:-1.3px;font-weight:500;margin:12px 0 0}.section-note{font-family:monospace;font-size:10px;color:var(--muted)}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .2s,box-shadow .2s}.project:hover{transform:translateY(-5px);box-shadow:0 10px 25px #2028210a}.art{height:175px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.cinema{background:#e7e9e1}.ticket{background:#244c39;color:#e9eecb;padding:21px 27px;border-radius:7px;transform:rotate(-9deg);box-shadow:9px 12px 0 #bdc8b2;font-family:Georgia,serif;font-size:30px;letter-spacing:-1px}.ticket small{display:block;font:8px monospace;letter-spacing:3px;margin-top:12px;border-top:1px dashed #829781;padding-top:12px}.kingdom{background:#ede4d5}.seal{width:105px;height:119px;background:#81482f;clip-path:polygon(0 0,100% 0,100% 76%,50% 100%,0 76%);display:grid;place-items:center;color:#f1d8a8;font:61px Georgia,serif}.pass-art{background:#e1e6ee}.pass{width:164px;background:#fafbff;border:1px solid #c3cbdb;border-radius:8px;transform:rotate(8deg);padding:16px;box-shadow:7px 9px 0 #bdc8d9}.pass b{font-size:17px;letter-spacing:-1px}.pass small{display:block;font:8px monospace;color:#66768c;margin-top:8px}.barcode{height:23px;background:repeating-linear-gradient(90deg,#4d5c72 0 2px,transparent 2px 4px,#4d5c72 4px 5px,transparent 5px 8px);margin-top:17px}.project-body{padding:22px}.project-top{display:flex;justify-content:space-between;align-items:center}.project h3{font-size:18px;font-weight:500;letter-spacing:-.5px;margin:0}.project-num{font:10px monospace;color:var(--muted)}.project p{font-size:12px;line-height:1.8;color:var(--muted);min-height:65px;margin:13px 0 19px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font:9px monospace;border:1px solid var(--line);padding:5px 7px;border-radius:3px}.about{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:70px}.about h2{font:400 39px/1.17 Georgia,serif;letter-spacing:-1.3px;margin:19px 0}.about p{font-size:14px;line-height:1.9;color:var(--muted);margin:0 0 18px}.about p strong{color:var(--ink);font-weight:500}.skills{display:flex;gap:9px;flex-wrap:wrap;margin-top:25px}.skills span{border:1px solid #cbd4c2;border-radius:30px;padding:9px 13px;font-size:10px}.contact{background:var(--green);border-radius:10px;color:var(--paper);padding:40px 44px;display:flex;align-items:center;justify-content:space-between;gap:30px;margin:0 0 55px}.contact h2{font:400 35px Georgia,serif;letter-spacing:-1px;margin:0 0 12px}.contact p{font-size:12px;line-height:1.8;color:#d0ddcf;margin:0;max-width:460px}.contact-mark{font-size:60px;color:var(--lime);line-height:1}footer{border-top:1px solid var(--line);padding:23px 0 30px;display:flex;justify-content:space-between;gap:20px;font:10px monospace;color:var(--muted)}footer a:hover{color:var(--green)}.skip{position:absolute;top:-100px;left:20px;background:var(--ink);color:white;padding:12px;z-index:10}.skip:focus{top:10px}@media(min-width:1500px){.hero{padding-top:105px;padding-bottom:90px}}@media(max-width:850px){.wrap{padding:0 25px}.nav-note{display:none}.hero{gap:25px;grid-template-columns:1.15fr 1fr}h1{letter-spacing:-3px}.visual{height:355px}.orbit{width:245px;height:245px}.projects{gap:12px}.project-body{padding:17px}.about{gap:35px}.strip{flex-wrap:wrap;justify-content:center;gap:18px}.strip>span:first-child{width:100%;text-align:center}}@media(max-width:600px){nav{min-height:80px;gap:12px}.logo{font-size:13px}.logo span{height:29px;width:29px;font-size:10px}.links{gap:15px;font-size:11px}.hero{grid-template-columns:1fr;padding:48px 0 35px;gap:35px}h1{font-size:58px;margin-top:24px}.intro{font-size:14px}.hero-foot{margin-top:28px}.visual{height:305px;border-radius:130px 130px 7px 7px;max-width:390px;width:100%;margin:auto}.visual-label{bottom:20px}.spark{top:85px}.projects{grid-template-columns:1fr;gap:20px}.art{height:190px}.project p{min-height:0}.project-body{padding:23px}.section-note{display:none}section{padding:43px 0}.section-head h2{font-size:29px}.about{grid-template-columns:1fr;gap:13px}.about h2{font-size:34px}.contact{padding:29px 25px;margin-bottom:35px;gap:12px}.contact h2{font-size:29px}.contact-mark{font-size:40px}footer{font-size:9px}.strip{font-size:10px}.strip strong{font-size:11px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ömer Faruk Kara — Bilgisayar Mühendisliği | AI &amp; Backend Portföyü</title>
+  <meta name="description" content="Ömer Faruk Kara — Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisi. Yapay zekâ, backend sistemleri, veri işleme ve yazılım mimarisi üzerine kişisel mühendislik portföyü.">
+  <meta name="author" content="Ömer Faruk Kara">
+  <meta name="theme-color" content="#070B14">
+  <link rel="canonical" href="https://omerfaruk1609.github.io/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://omerfaruk1609.github.io/">
+  <meta property="og:title" content="Ömer Faruk Kara — Merakla başlar. Kodla şekillenir.">
+  <meta property="og:description" content="Yapay zekâ, backend sistemleri ve yazılım mimarisi üzerine çalışan bilgisayar mühendisliği öğrencisi. CinePick, BUYRUK, CampusPass ve KintsugiText mühendislik çalışmaları.">
+  <meta property="og:locale" content="tr_TR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ömer Faruk Kara — AI &amp; Backend Mühendislik Portföyü">
+  <meta name="twitter:description" content="Merakla başlar. Kodla şekillenir. Yapay zekâ, backend mimarisi ve sistem tasarımı çalışmaları.">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070B14'/%3E%3Crect x='2' y='2' width='60' height='60' fill='none' stroke='%2334D399' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='22' fill='%23EEF2F7'%3E%C3%96FK%3C/text%3E%3C/svg%3E">
+
+  <!-- Editorial & Technical Typography (Turkish latin-ext supported) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Cosmic Navy Surface System */
+      --bg: #070B14;
+      --bg-elevated: #0C1222;
+      --bg-panel: #111A2E;
+      --bg-panel-hover: #152038;
+
+      /* Editorial Ink Hierarchy */
+      --ink: #EEF2F7;
+      --ink-secondary: #A4B2C9;
+      --ink-muted: #7C8BA6;
+
+      /* Controlled Emerald Signal */
+      --emerald: #34D399;
+      --emerald-dim: #22A576;
+      --emerald-soft: rgba(52, 211, 153, 0.08);
+      --emerald-border: rgba(52, 211, 153, 0.28);
+
+      /* Hairline Grid System */
+      --line: rgba(218, 228, 245, 0.11);
+      --line-strong: rgba(218, 228, 245, 0.22);
+      --line-subtle: rgba(218, 228, 245, 0.06);
+
+      /* Fonts */
+      --font-display: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-editorial: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+      /* Layout */
+      --max-w: 1320px;
+      --gutter: clamp(20px, 4vw, 56px);
+      --nav-h: 72px;
+      --radius: 2px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-h) + 28px);
+      background-color: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      background-color: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: var(--emerald);
+      color: #04100B;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--emerald);
+      outline-offset: 3px;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -120px;
+      left: 20px;
+      z-index: 200;
+      padding: 12px 18px;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--emerald);
+      transition: top 0.2s var(--ease);
+    }
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    /* Container & Editorial Grid Rules */
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    .mono-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-index {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 18px;
+    }
+
+    .section-index::before {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: var(--emerald);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4.2vw, 54px);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 0;
+    }
+
+    .section-title em {
+      font-family: var(--font-editorial);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--emerald);
+    }
+
+    /* Fixed Architectural Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: rgba(7, 11, 20, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .scroll-progress {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background: var(--emerald);
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+
+    .nav-bar {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      transition: border-color 0.25s var(--ease), color 0.25s var(--ease);
+    }
+
+    .brand:hover .brand-mark {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      padding: 8px 0;
+      position: relative;
+      transition: color 0.2s var(--ease);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 1px;
+      background: var(--emerald);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="true"] {
+      color: var(--ink);
+    }
+
+    .nav-links a[aria-current="true"]::after,
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nav-github {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .nav-github:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-elevated);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .menu-toggle span {
+      width: 18px;
+      height: 1.5px;
+      background: var(--ink);
+      transition: transform 0.25s var(--ease), opacity 0.2s var(--ease);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(3.25px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+      transform: translateY(-3.25px) rotate(-45deg);
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: var(--nav-h);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      background: rgba(7, 11, 20, 0.98);
+      border-top: 1px solid var(--line);
+      padding: 32px var(--gutter);
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--line);
+    }
+
+    .mobile-drawer-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 4px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .mobile-drawer-links a span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--emerald);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      padding-top: calc(var(--nav-h) + 48px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    .hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.72;
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background:
+        radial-gradient(ellipse 70% 55% at 72% 30%, rgba(52, 211, 153, 0.06), transparent 70%),
+        linear-gradient(180deg, rgba(7, 11, 20, 0.15) 0%, rgba(7, 11, 20, 0.88) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding: clamp(32px, 6vh, 72px) 0 clamp(40px, 6vh, 72px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+      gap: 48px;
+      align-items: end;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 14px;
+      border: 1px solid var(--line-strong);
+      background: rgba(12, 18, 34, 0.78);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin-bottom: 28px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--emerald);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(44px, 7.2vw, 98px);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      margin: 0 0 28px;
+      max-width: 14ch;
+    }
+
+    .hero h1 .line-accent {
+      display: block;
+      color: var(--ink);
+    }
+
+    .hero h1 .line-accent em {
+      font-family: var(--font-editorial);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--emerald);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      max-width: 60ch;
+      font-size: clamp(17px, 1.45vw, 20px);
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      margin: 0 0 38px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 26px;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border: 1px solid var(--ink);
+      transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease), transform 0.25s var(--ease);
+    }
+
+    .btn-primary:hover {
+      background: var(--emerald);
+      border-color: var(--emerald);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 24px;
+      background: rgba(12, 18, 34, 0.72);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      border: 1px solid var(--line-strong);
+      transition: border-color 0.25s var(--ease), color 0.25s var(--ease), background-color 0.25s var(--ease);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+      background: var(--bg-elevated);
+    }
+
+    /* Hero Right Technical Dossier */
+    .hero-aside {
+      border: 1px solid var(--line);
+      background: rgba(12, 18, 34, 0.84);
+      padding: 24px;
+    }
+
+    .hero-aside-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-aside-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .hero-aside-list li {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    .hero-aside-list li:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .hero-aside-list .k {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ink-muted);
+    }
+
+    .hero-aside-list .v {
+      font-size: 14px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* Hero Bottom Quick Index Strip (30-Second Recruiter Bar) */
+    .hero-dossier-strip {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid var(--line);
+      background: rgba(12, 18, 34, 0.72);
+    }
+
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .dossier-cell {
+      padding: 18px 20px;
+      border-right: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: background-color 0.2s var(--ease);
+    }
+
+    .dossier-cell:first-child {
+      padding-left: 0;
+    }
+
+    .dossier-cell:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .dossier-cell:hover {
+      background: rgba(52, 211, 153, 0.04);
+    }
+
+    .dossier-cell .idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--emerald);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .dossier-cell .name {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .dossier-cell .role {
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .dossier-cell .arrow {
+      font-family: var(--font-mono);
+      color: var(--ink-muted);
+      transition: transform 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .dossier-cell:hover .arrow {
+      color: var(--emerald);
+      transform: translate(2px, -2px);
+    }
+
+    /* Standard Section Spacing */
+    .section-block {
+      padding: clamp(76px, 9vw, 128px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* 01. About Section */
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+      gap: clamp(36px, 6vw, 88px);
+      align-items: start;
+    }
+
+    .about-spec-table {
+      margin-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .about-spec-row {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 16px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .about-spec-row dt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding-top: 2px;
+    }
+
+    .about-spec-row dd {
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .about-prose {
+      font-size: clamp(16px, 1.25vw, 18px);
+      line-height: 1.75;
+      color: var(--ink-secondary);
+    }
+
+    .about-prose p {
+      margin: 0 0 22px;
+    }
+
+    .about-prose strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .focus-matrix {
+      margin-top: 40px;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .focus-item {
+      padding: 20px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-elevated);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: background-color 0.25s var(--ease);
+    }
+
+    .focus-item:hover {
+      background: var(--bg-panel);
+    }
+
+    .focus-item .f-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--emerald);
+    }
+
+    .focus-item .f-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    /* 02. Projects Section */
+    .projects-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 28px;
+      margin-bottom: 52px;
+    }
+
+    .projects-header-note {
+      max-width: 44ch;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      margin: 16px 0 0;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: var(--ink-secondary);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+
+    .projects-stack {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(56px, 7vw, 96px);
+    }
+
+    .project-case {
+      border: 1px solid var(--line);
+      background: var(--bg-elevated);
+      transition: border-color 0.3s var(--ease);
+    }
+
+    .project-case.is-hidden {
+      display: none;
+    }
+
+    .project-case.is-highlighted {
+      border-color: var(--emerald-border);
+    }
+
+    /* Shared Project Anatomy */
+    .case-head {
+      padding: clamp(24px, 3vw, 40px);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+
+    .case-kicker {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .case-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--emerald);
+      letter-spacing: 0.14em;
+    }
+
+    .case-badge {
+      padding: 4px 10px;
+      border: 1px solid var(--emerald-border);
+      background: var(--emerald-soft);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--emerald);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .case-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    .case-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.6vw, 46px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    .case-subtitle {
+      font-family: var(--font-editorial);
+      font-style: italic;
+      font-size: clamp(18px, 1.8vw, 23px);
+      color: var(--ink-secondary);
+      margin: 6px 0 0;
+    }
+
+    .case-head-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 18px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .case-link:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    /* Project Visual Stage (with Image + Graceful SVG Fallback) */
+    .visual-stage {
+      position: relative;
+      background: #080E1B;
+      overflow: hidden;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .visual-stage img.project-screenshot {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+      display: block;
+    }
+
+    .visual-stage.is-fallback img.project-screenshot {
+      display: none;
+    }
+
+    .visual-svg-wrap {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      padding: clamp(20px, 3vw, 36px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .visual-caption {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .diagram-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 8 Required Fields Grid Blocks */
+    .spec-cell {
+      padding: clamp(20px, 2.6vw, 32px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .spec-cell-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 12px;
+    }
+
+    .spec-cell-label span.n {
+      color: var(--ink-muted);
+    }
+
+    .spec-cell p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+    }
+
+    .feature-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .feature-list li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+    }
+
+    .feature-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--emerald);
+      font-family: var(--font-mono);
+    }
+
+    .tech-tokens {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tech-token {
+      padding: 6px 11px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .meta-footer-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: rgba(7, 11, 20, 0.55);
+    }
+
+    .meta-footer-cell {
+      padding: 18px clamp(20px, 2.6vw, 32px);
+      border-right: 1px solid var(--line);
+    }
+
+    .meta-footer-cell:last-child {
+      border-right: none;
+    }
+
+    /* Layout Variant 1: CinePick (Flagship Full-Width Panoramic Case Study) */
+    .cinepick-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+
+    .cinepick-metric {
+      padding: 24px clamp(20px, 2.6vw, 32px);
+      border-right: 1px solid var(--line);
+    }
+
+    .cinepick-metric:last-child {
+      border-right: none;
+    }
+
+    .cinepick-metric .metric-val {
+      font-family: var(--font-display);
+      font-size: clamp(22px, 2.4vw, 30px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .cinepick-metric .metric-val em {
+      font-style: normal;
+      color: var(--emerald);
+    }
+
+    .cinepick-metric .metric-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .cinepick-columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cinepick-columns > .spec-cell:nth-child(odd) {
+      border-right: 1px solid var(--line);
+    }
+
+    /* Layout Variant 2: BUYRUK (Asymmetric Left-Visual / Right-Engineering Split) */
+    .split-left-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    }
+
+    .split-left-layout .visual-stage {
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      min-height: 440px;
+    }
+
+    .split-column {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-bottom-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .split-bottom-grid > .spec-cell:first-child {
+      border-right: 1px solid var(--line);
+    }
+
+    /* Layout Variant 3: CampusPass (Reversed Right-Visual / Left-Dossier Split) */
+    .split-right-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    }
+
+    .split-right-layout .visual-stage {
+      border-left: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      min-height: 420px;
+    }
+
+    .mocha-callout {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border: 1px solid var(--emerald-border);
+      background: var(--emerald-soft);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--emerald);
+    }
+
+    /* Layout Variant 4: KintsugiText (Horizontal Pipeline Band + 3-Column Spec) */
+    .kintsugi-band {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kintsugi-3col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .kintsugi-3col > .spec-cell {
+      border-right: 1px solid var(--line);
+    }
+
+    .kintsugi-3col > .spec-cell:last-child {
+      border-right: none;
+    }
+
+    .kintsugi-2col {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+    }
+
+    .kintsugi-2col > .spec-cell:first-child {
+      border-right: 1px solid var(--line);
+    }
+
+    /* 03. Technical Skills Matrix */
+    .skills-intro-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 44px;
+    }
+
+    .skills-ledger {
+      border-top: 1px solid var(--line);
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 240px 1fr 220px;
+      gap: 24px;
+      align-items: center;
+      padding: 24px 12px;
+      border-bottom: 1px solid var(--line);
+      transition: background-color 0.2s var(--ease);
+    }
+
+    .skill-row:hover {
+      background: rgba(12, 18, 34, 0.75);
+    }
+
+    .skill-cat {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .skill-cat-idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--emerald);
+    }
+
+    .skill-cat-name {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .skill-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-chip {
+      padding: 7px 13px;
+      border: 1px solid var(--line);
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .skill-chip:hover,
+    .skill-chip.is-active {
+      border-color: var(--emerald);
+      color: var(--emerald);
+      background: var(--emerald-soft);
+    }
+
+    .skill-usage {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .skill-usage strong {
+      display: block;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      margin-top: 4px;
+    }
+
+    /* 04. Experience & Community */
+    .exp-grid {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .exp-entry {
+      padding: clamp(28px, 3.4vw, 44px);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-elevated);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    .exp-type {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--emerald);
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .exp-org {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 2.4vw, 32px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+
+    .exp-role {
+      font-family: var(--font-editorial);
+      font-style: italic;
+      font-size: 19px;
+      color: var(--ink-secondary);
+      margin: 0 0 18px;
+    }
+
+    .exp-desc {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+    }
+
+    .exp-pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .exp-pillars span {
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* 05. Contact Section */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: clamp(36px, 6vw, 84px);
+      align-items: start;
+    }
+
+    .contact-title {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 4.8vw, 62px);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin: 0 0 22px;
+    }
+
+    .contact-title em {
+      font-family: var(--font-editorial);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--emerald);
+    }
+
+    .contact-lead {
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      max-width: 46ch;
+      margin: 0 0 28px;
+    }
+
+    .contact-ledger {
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-row-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-row-val {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .contact-row-val.is-editable {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .contact-row-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mini-btn {
+      padding: 8px 13px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .mini-btn:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    .editable-tag {
+      padding: 5px 10px;
+      border: 1px dashed var(--line-strong);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .copy-feedback {
+      min-height: 20px;
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--emerald);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 32px 0 42px;
+      background: var(--bg);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .footer-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      color: var(--ink-secondary);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .footer-top:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    /* Progressive Scroll Reveal */
+    .js-reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .js-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1080px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-aside {
+        max-width: 620px;
+      }
+
+      .dossier-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .dossier-cell:nth-child(2) {
+        border-right: none;
+        padding-right: 0;
+      }
+
+      .dossier-cell:nth-child(3) {
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .dossier-cell:nth-child(4) {
+        border-top: 1px solid var(--line);
+      }
+
+      .about-layout,
+      .contact-layout,
+      .split-left-layout,
+      .split-right-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .split-left-layout .visual-stage,
+      .split-right-layout .visual-stage {
+        border-left: none;
+        border-right: none;
+        min-height: 320px;
+      }
+
+      .split-right-layout .visual-stage {
+        order: -1;
+      }
+
+      .skill-row {
+        grid-template-columns: 190px 1fr;
+      }
+
+      .skill-usage {
+        grid-column: 1 / -1;
+        text-align: left;
+      }
+
+      .kintsugi-3col {
+        grid-template-columns: 1fr;
+      }
+
+      .kintsugi-3col > .spec-cell {
+        border-right: none;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links,
+      .nav-github {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .focus-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cinepick-metrics,
+      .cinepick-columns,
+      .split-bottom-grid,
+      .kintsugi-2col,
+      .meta-footer-strip,
+      .exp-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cinepick-metric,
+      .cinepick-columns > .spec-cell:nth-child(odd),
+      .split-bottom-grid > .spec-cell:first-child,
+      .kintsugi-2col > .spec-cell:first-child,
+      .meta-footer-cell {
+        border-right: none;
+      }
+
+      .cinepick-metric,
+      .meta-footer-cell {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .cinepick-metric:last-child,
+      .meta-footer-cell:last-child {
+        border-bottom: none;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .dossier-grid,
+      .focus-matrix {
+        grid-template-columns: 1fr;
+      }
+
+      .dossier-cell {
+        border-right: none;
+        padding-left: 0;
+        padding-right: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .dossier-cell:first-child {
+        border-top: none;
+      }
+
+      .skill-row {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .about-spec-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+      .js-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
 </head>
-<body id="baslangic">
-<a class="skip" href="#icerik">İçeriğe geç</a>
-<div class="wrap">
-<header><nav aria-label="Ana gezinme"><a href="#baslangic" class="logo"><span>ÖFK</span>Ömer Faruk Kara</a><div class="links"><a href="#projeler">Projeler</a><a href="#hakkimda">Hakkımda</a><a href="#birlikte">Birlikte</a></div><div class="nav-note"><span class="dot"></span>Ankara, Türkiye</div></nav></header>
-<main id="icerik">
-  <p>Bu site ADS 352 Açık Kaynak Yazılım Geliştirme dersi için oluşturulmuştur!</p>
-<div class="hero">
-<div><div class="eyebrow">Merhaba, ben Ömer Faruk</div><h1>Merakla başlar.<br><em>Kodla</em> şekillenir.</h1><p class="intro">Bilgisayar mühendisliği öğrencisiyim. Fikirleri yazılıma dönüştürüyor; yapay zekâ, web ve oyun geliştirme dünyalarını keşfediyorum.</p><div class="actions"><a class="button" href="#projeler">Projelerimi keşfet <span aria-hidden="true">↗</span></a><a class="text-link" href="#hakkimda">Beni tanı <span aria-hidden="true">↓</span></a></div><div class="hero-foot"><span>Gazi Üniversitesi</span><span>Öğren · dene · geliştir</span></div></div>
-<div class="visual" role="img" aria-label="Birbirini kesen yörüngeler içinde yeşil bir küre: fikirlerin buluşmasını temsil eden soyut tasarım"><div class="floating">&lt; fikirden gerçeğe /&gt;</div><div class="orbit"></div><div class="orbit two"></div><div class="orbit three"></div><div class="core"></div><div class="spark"></div><div class="visual-label"><span>KEŞFET. ÖĞREN. ÜRET.</span><span>01 — ∞</span></div></div>
-</div>
-<div class="strip" aria-label="İlgi alanları"><span>ODAK NOKTALARIM</span><strong>Yazılım geliştirme</strong><i aria-hidden="true">✳</i><strong>Yapay zekâ</strong><i aria-hidden="true">✳</i><strong>Oyun tasarımı</strong><i aria-hidden="true">✳</i><strong>Veri bilimi</strong></div>
-<section id="projeler" aria-labelledby="projeler-baslik"><div class="section-head"><div><div class="eyebrow">Fikirlerin somut hâli</div><h2 id="projeler-baslik">Üzerinde çalıştıklarım.</h2></div><span class="section-note">SEÇİLMİŞ PROJELER / 01—03</span></div>
-<div class="projects">
-<article class="project"><div class="art cinema" aria-hidden="true"><div class="ticket">CinePick<small>BİR SONRAKİ HİKÂYENİ BUL.</small></div></div><div class="project-body"><div class="project-top"><h3>CinePick</h3><span class="project-num">01 / WEB</span></div><p>Anlamsal aramayla film keşfini kolaylaştıran, yapay zekâ destekli bir film öneri projesi.</p><div class="tags"><span>Spring Boot</span><span>React</span><span>pgvector</span></div></div></article>
-<article class="project"><div class="art kingdom" aria-hidden="true"><div class="seal">B</div></div><div class="project-body"><div class="project-top"><h3>BUYRUK</h3><span class="project-num">02 / OYUN</span></div><p>Bir hükümdarın kararlarını, dallanan hikâyeleri ve dil modelleriyle üretilen olayları bir araya getiren oyun projesi.</p><div class="tags"><span>Oyun geliştirme</span><span>LLM</span><span>Hikâye tasarımı</span></div></div></article>
-<article class="project"><div class="art pass-art" aria-hidden="true"><div class="pass"><b>CampusPass</b><small>ETKİNLİK · KAYIT · KATILIM</small><div class="barcode"></div></div></div><div class="project-body"><div class="project-top"><h3>CampusPass</h3><span class="project-num">03 / WEB3</span></div><p>Etkinlik oluşturma, kayıt ve katılım doğrulamasını akıllı sözleşmelerle buluşturan bir kampüs uygulaması.</p><div class="tags"><span>React + TypeScript</span><span>Solidity</span><span>Monad</span></div></div></article>
-</div></section>
-<section id="hakkimda" class="about" aria-labelledby="hakkimda-baslik"><div><div class="eyebrow">Kodun arkasındaki kişi</div><h2 id="hakkimda-baslik">Biraz mühendislik,<br>bolca merak.</h2></div><div><p>Ben <strong>Ömer Faruk Kara.</strong> Gazi Üniversitesi’nde bilgisayar mühendisliği okuyorum; endüstri mühendisliğiyle de bakış açımı genişletiyorum. Bir fikrin nasıl çalıştığını anlamak kadar, onu hayata geçirmek de hoşuma gidiyor.</p><p>Web uygulamalarından dil modellerine, oyun mekaniklerinden veri analizine kadar farklı alanlarda üretiyorum. Öğrenci topluluklarında ise iletişim ve sosyal medya çalışmalarına katkı sağlıyorum.</p><p>Bu sayfa, öğrendiklerimin ve yapmaya cesaret ettiklerimin küçük bir vitrini.</p><div class="skills" aria-label="Çalıştığım teknolojiler"><span>Java / Spring</span><span>React</span><span>Python</span><span>C#</span><span>Yapay zekâ & LLM</span></div></div></section>
-<section id="birlikte" class="contact" aria-labelledby="birlikte-baslik"><div><h2 id="birlikte-baslik">İyi fikirler, birlikte büyür.</h2><p>Yazılım, yapay zekâ ya da oyunlar… Merak ettiğim çok şey, hayata geçirmek istediğim daha çok fikir var. Yolumuz bir projede kesişebilir.</p><!-- İletişim adresini eklemek için buraya mailto bağlantısı yerleştirebilirsin. --></div><span class="contact-mark" aria-hidden="true">✳</span></section>
-</main>
-<footer><span>© 2026 ADS </span><a href="#baslangic">Merak etmeye devam. ↑</a></footer>
-</div>
+<body>
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+
+  <!-- Fixed Architectural Navigation -->
+  <header class="site-header">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="container nav-bar">
+      <a class="brand" href="#hero" aria-label="Ömer Faruk Kara Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">ÖFK</span>
+        <span>Ömer Faruk Kara</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana gezinme">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#yetkinlikler">Yetkinlikler</a>
+        <a href="#deneyim">Deneyim</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-github" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Gezinme menüsünü aç" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobil gezinme">
+      <a href="#hakkimda">Hakkımda <span>01</span></a>
+      <a href="#projeler">Projeler <span>02</span></a>
+      <a href="#yetkinlikler">Yetkinlikler <span>03</span></a>
+      <a href="#deneyim">Deneyim <span>04</span></a>
+      <a href="#iletisim">İletişim <span>05</span></a>
+    </nav>
+    <div>
+      <a class="btn-secondary" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">
+        GitHub Profilim (Omerfaruk1609) <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 00. HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Computer Engineering Student | AI &amp; Backend Developer</span>
+          </div>
+
+          <h1 id="hero-title">
+            Merakla başlar.
+            <span class="line-accent"><em>Kodla</em> şekillenir.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Yapay zekâ, backend sistemleri ve yazılım mimarisi üzerine çalışan bir bilgisayar mühendisliği öğrencisiyim. Fikirleri çalışan sistemlere dönüştürmeyi seviyorum.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn-primary" href="#projeler">
+              <span>Projelerimi keşfet</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn-secondary" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">
+              <span>GitHub profilim</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Mühendislik özeti">
+          <div class="hero-aside-head">
+            <span class="mono-label">00 // PROFİL DOSYASI</span>
+            <span class="mono-label" style="color: var(--emerald);">GAZİ CENG</span>
+          </div>
+          <ul class="hero-aside-list">
+            <li>
+              <span class="k">Kurum</span>
+              <span class="v">Gazi Üniversitesi – Bilgisayar Mühendisliği</span>
+            </li>
+            <li>
+              <span class="k">Ana Ekseni</span>
+              <span class="v">AI / ML Entegrasyonu &amp; Backend Mimarisi</span>
+            </li>
+            <li>
+              <span class="k">Seçili Sistemler</span>
+              <span class="v">CinePick · BUYRUK · CampusPass · KintsugiText</span>
+            </li>
+            <li>
+              <span class="k">Topluluk</span>
+              <span class="v">ACM Gazi — Sosyal Medya Komitesi Başkanı</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="hero-dossier-strip" aria-label="Öne çıkan projelere hızlı geçiş">
+        <div class="container dossier-grid">
+          <a class="dossier-cell" href="#proje-cinepick">
+            <div>
+              <span class="idx">01 // ANA PROJE</span>
+              <span class="name">CinePick</span>
+              <span class="role">Spring Boot · pgvector · ONNX</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="dossier-cell" href="#proje-buyruk">
+            <div>
+              <span class="idx">02 // GAME &amp; LLM</span>
+              <span class="name">BUYRUK</span>
+              <span class="role">Godot · PyTorch · Fallback</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="dossier-cell" href="#proje-campuspass">
+            <div>
+              <span class="idx">03 // BLOCKCHAIN</span>
+              <span class="name">CampusPass</span>
+              <span class="role">Solidity · Monad · 12 Mocha</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="dossier-cell" href="#proje-kintsugitext">
+            <div>
+              <span class="idx">04 // TURKISH NLP</span>
+              <span class="name">KintsugiText</span>
+              <span class="role">FastAPI · TF-IDF · Hibrit</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. HAKKIMDA -->
+    <section class="section-block" id="hakkimda" aria-labelledby="hakkimda-title">
+      <div class="container about-layout">
+        <div class="js-reveal">
+          <div class="section-index">01 // HAKKIMDA</div>
+          <h2 class="section-title" id="hakkimda-title">
+            Sistem kuran,<br>
+            <em>problemi</em> parçalayan<br>
+            mühendislik yaklaşımı.
+          </h2>
+
+          <dl class="about-spec-table">
+            <div class="about-spec-row">
+              <dt>İsim</dt>
+              <dd>Ömer Faruk Kara</dd>
+            </div>
+            <div class="about-spec-row">
+              <dt>Unvan</dt>
+              <dd>Computer Engineering Student | AI &amp; Backend Developer</dd>
+            </div>
+            <div class="about-spec-row">
+              <dt>Üniversite</dt>
+              <dd>Gazi Üniversitesi – Bilgisayar Mühendisliği</dd>
+            </div>
+            <div class="about-spec-row">
+              <dt>Topluluk</dt>
+              <dd>ACM Gazi – Sosyal Medya Komitesi Başkanı</dd>
+            </div>
+            <div class="about-spec-row">
+              <dt>GitHub</dt>
+              <dd>
+                <a href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer" style="color: var(--emerald);">
+                  github.com/Omerfaruk1609 ↗
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="js-reveal">
+          <div class="about-prose">
+            <p>
+              Teknolojiyi yalnızca hazır araçları tüketen bir kullanıcı olarak değil, <strong>arka plandaki veri akışını, servis sınırlarını ve hata senaryolarını tasarlayan</strong> bir mühendis adayı olarak ele alıyorum. Gazi Üniversitesi Bilgisayar Mühendisliği eğitimimin yanında kişisel yazılım projeleri geliştiriyor; bir fikrin mimari şemadan çalışan, test edilebilir bir sisteme dönüşme sürecine odaklanıyorum.
+            </p>
+            <p>
+              Çalışmalarımda özellikle <strong>yapay zekâ modellerinin gerçek uygulamalara entegrasyonu</strong>, ölçeklenebilir backend mimarileri, veri işleme hatları ve oyun sistemleri öne çıkıyor. Bir modelin çıktısını doğrudan kullanıcıya sunmak yerine; vektör indeksleme, önbellekleme, doğrulama katmanları ve model yanıtı alınamadığında devreye giren fallback mekanizmalarıyla güvenilir hâle getirmeyi önemsiyorum.
+            </p>
+            <p>
+              Teknik üretimin yanında <strong>ACM Gazi Sosyal Medya Komitesi Başkanlığı</strong> görevimle ekip içi koordinasyon, içerik planlama ve topluluk iletişimi süreçlerini yürütüyorum. Farklı disiplinlerden insanlarla aynı hedef etrafında düzenli çalışmak, mühendislik projelerimdeki sorumluluk ve dokümantasyon disiplinimi de doğrudan besliyor.
+            </p>
+          </div>
+
+          <div class="focus-matrix" aria-label="Odak alanlarım">
+            <div class="focus-item">
+              <span class="f-num">01</span>
+              <span class="f-title">Artificial Intelligence &amp; Machine Learning</span>
+            </div>
+            <div class="focus-item">
+              <span class="f-num">02</span>
+              <span class="f-title">Backend Engineering</span>
+            </div>
+            <div class="focus-item">
+              <span class="f-num">03</span>
+              <span class="f-title">Full-Stack Development</span>
+            </div>
+            <div class="focus-item">
+              <span class="f-num">04</span>
+              <span class="f-title">Data Science</span>
+            </div>
+            <div class="focus-item">
+              <span class="f-num">05</span>
+              <span class="f-title">Game Development &amp; LLM Integration</span>
+            </div>
+            <div class="focus-item">
+              <span class="f-num">06</span>
+              <span class="f-title">Distributed Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PROJELERİM -->
+    <section class="section-block" id="projeler" aria-labelledby="projeler-title">
+      <div class="container">
+        <div class="projects-header js-reveal">
+          <div>
+            <div class="section-index">02 // PROJELERİM</div>
+            <h2 class="section-title" id="projeler-title">Seçilmiş <em>mühendislik</em> çalışmaları.</h2>
+            <p class="projects-header-note">
+              Her çalışma; çözdüğü problem, sistem mimarisi, seçilen teknolojiler ve doğrulama yöntemiyle ele alınmıştır.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Proje kategorisi filtresi">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tümü (4)</button>
+            <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+            <button class="filter-btn" type="button" data-filter="game" aria-pressed="false">Game &amp; LLM</button>
+            <button class="filter-btn" type="button" data-filter="blockchain" aria-pressed="false">Blockchain</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- PROJE 01: CINEPICK (ANA PROJE - Flagship Full-Width Panoramic Study) -->
+          <article class="project-case js-reveal" id="proje-cinepick" data-categories="ai backend">
+            <header class="case-head">
+              <div>
+                <div class="case-kicker">
+                  <span class="case-num">01 / 04</span>
+                  <span class="case-badge">Ana Proje · Flagship System</span>
+                  <!-- DÜZENLENEBİLİR ALAN: CinePick mevcut geliştirme durumu -->
+                  <span class="case-status-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Durum: Geliştiriliyor / Teknik Doğrulama Tamamlandı
+                  </span>
+                </div>
+                <h3 class="case-title">CinePick</h3>
+                <p class="case-subtitle">AI-Powered Movie Recommendation System</p>
+              </div>
+
+              <div class="case-head-actions">
+                <!-- DÜZENLENEBİLİR ALAN: CinePick GitHub depo bağlantısı doğrudan repo URL'si ile güncellenebilir -->
+                <a class="case-link" href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Deposu (Düzenlenebilir URL)</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </header>
+
+            <!-- 6. Ekran görüntüsü veya proje görseli (Tam genişlik mimari sahne + görsel yedekleme) -->
+            <div class="visual-stage" style="border-bottom: 1px solid var(--line); min-height: 330px;">
+              <!-- DÜZENLENEBİLİR ALAN: Ekran görüntüsü eklemek için src="" içine görsel yolunu yazın -->
+              <img class="project-screenshot" src="" alt="CinePick yapay zekâ destekli film öneri sistemi arayüzü">
+              <div class="visual-svg-wrap">
+                <svg class="diagram-svg" viewBox="0 0 1160 260" role="img" aria-label="CinePick hibrit öneri ve 384 boyutlu vektör arama mimari diyagramı">
+                  <defs>
+                    <pattern id="cineGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(218,228,245,0.05)" stroke-width="1"/>
+                    </pattern>
+                  </defs>
+                  <rect width="1160" height="260" fill="url(#cineGrid)"/>
+
+                  <!-- Client -->
+                  <rect x="24" y="72" width="170" height="114" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                  <text x="40" y="98" fill="#34D399" font-family="monospace" font-size="10">01 // İSTEMCİ</text>
+                  <text x="40" y="124" fill="#EEF2F7" font-family="sans-serif" font-size="16" font-weight="600">React UI</text>
+                  <text x="40" y="148" fill="#7C8BA6" font-family="monospace" font-size="11">Tercih analizi</text>
+                  <text x="40" y="166" fill="#7C8BA6" font-family="monospace" font-size="11">Anlamsal sorgu</text>
+
+                  <!-- Arrow 1 -->
+                  <line x1="194" y1="129" x2="254" y2="129" stroke="#34D399" stroke-width="1.5"/>
+                  <polygon points="254,124 264,129 254,134" fill="#34D399"/>
+
+                  <!-- Core API -->
+                  <rect x="266" y="48" width="240" height="162" fill="#111A2E" stroke="#34D399" stroke-opacity="0.55"/>
+                  <text x="284" y="74" fill="#34D399" font-family="monospace" font-size="10">02 // BACKEND ÇEKİRDEK</text>
+                  <text x="284" y="102" fill="#EEF2F7" font-family="sans-serif" font-size="17" font-weight="600">Java 21 · Spring Boot</text>
+                  <text x="284" y="128" fill="#A4B2C9" font-family="monospace" font-size="11">Hibrit Öneri Motoru</text>
+                  <rect x="284" y="144" width="204" height="48" fill="#070B14" stroke="rgba(218,228,245,0.12)"/>
+                  <text x="296" y="164" fill="#EEF2F7" font-family="monospace" font-size="11">ONNX Runtime (384-dim)</text>
+                  <text x="296" y="182" fill="#7C8BA6" font-family="monospace" font-size="10">Embedding + Spring AI</text>
+
+                  <!-- Branches -->
+                  <line x1="506" y1="90" x2="586" y2="68" stroke="rgba(218,228,245,0.35)" stroke-width="1.5"/>
+                  <line x1="506" y1="129" x2="586" y2="129" stroke="#34D399" stroke-width="1.5"/>
+                  <line x1="506" y1="168" x2="586" y2="192" stroke="rgba(218,228,245,0.35)" stroke-width="1.5"/>
+
+                  <!-- Redis -->
+                  <rect x="588" y="28" width="250" height="66" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                  <text x="604" y="52" fill="#34D399" font-family="monospace" font-size="10">CACHE KATMANI</text>
+                  <text x="604" y="75" fill="#EEF2F7" font-family="sans-serif" font-size="14" font-weight="600">Redis · Düşük Gecikme</text>
+
+                  <!-- pgvector -->
+                  <rect x="588" y="102" width="250" height="72" fill="#0C1222" stroke="#34D399" stroke-opacity="0.5"/>
+                  <text x="604" y="126" fill="#34D399" font-family="monospace" font-size="10">VEKTÖR ARAMA · 2.050 FİLM</text>
+                  <text x="604" y="148" fill="#EEF2F7" font-family="sans-serif" font-size="14" font-weight="600">PostgreSQL + pgvector</text>
+                  <text x="604" y="164" fill="#7C8BA6" font-family="monospace" font-size="10">384-D kosinüs benzerlik</text>
+
+                  <!-- Spring AI LLM -->
+                  <rect x="588" y="182" width="250" height="58" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                  <text x="604" y="205" fill="#34D399" font-family="monospace" font-size="10">AÇIKLANABİLİRLİK</text>
+                  <text x="604" y="226" fill="#EEF2F7" font-family="sans-serif" font-size="14" font-weight="600">Spring AI · Öneri Gerekçesi</text>
+
+                  <!-- Output -->
+                  <line x1="838" y1="138" x2="906" y2="138" stroke="#34D399" stroke-width="1.5"/>
+                  <polygon points="906,133 916,138 906,143" fill="#34D399"/>
+
+                  <rect x="918" y="64" width="218" height="132" fill="#070B14" stroke="rgba(218,228,245,0.22)"/>
+                  <text x="936" y="90" fill="#34D399" font-family="monospace" font-size="10">03 // ÇIKTI &amp; DOĞRULAMA</text>
+                  <text x="936" y="116" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">Hibrit Sıralama</text>
+                  <text x="936" y="140" fill="#A4B2C9" font-family="monospace" font-size="11">Docker Compose</text>
+                  <text x="936" y="160" fill="#A4B2C9" font-family="monospace" font-size="11">Yük &amp; Performans Testi</text>
+                  <text x="936" y="180" fill="#7C8BA6" font-family="monospace" font-size="10">18 → 2.050 film ölçeği</text>
+                </svg>
+                <div class="visual-caption">
+                  <span>06 // PROJE GÖRSELİ &amp; SİSTEM TOPOLOJİSİ — CİNEPICK</span>
+                  <span>Hibrit Öneri Hattı: ONNX 384-D + pgvector + Redis + Spring AI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doğrulanmış Teknik Kazanımlar -->
+            <div class="cinepick-metrics" aria-label="CinePick teknik bulguları">
+              <div class="cinepick-metric">
+                <div class="metric-val">18 <em>→</em> 2.050 film</div>
+                <div class="metric-desc">Ölçeklenen ve indekslenen film veri kümesi</div>
+              </div>
+              <div class="cinepick-metric">
+                <div class="metric-val">384 <em>boyut</em></div>
+                <div class="metric-desc">ONNX çalışma zamanında çalışan gömme (embedding) modeli</div>
+              </div>
+              <div class="cinepick-metric">
+                <div class="metric-val">Yük &amp; <em>Performans</em></div>
+                <div class="metric-desc">Vektör arama ve önbellek katmanında doğrulama testleri</div>
+              </div>
+            </div>
+
+            <div class="cinepick-columns">
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">01 //</span> Projenin Amacı</div>
+                <p>
+                  Kullanıcının izleme geçmişi ve anlamsal beklentileri doğrultusunda, klasik etiket eşleştirmenin ötesine geçen ve her öneriyi gerekçesiyle açıklayabilen yapay zekâ destekli bir film öneri platformu kurmak.
+                </p>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">02 //</span> Çözdüğü Problem</div>
+                <p>
+                  Yalnızca tür veya anahtar kelime eşleştirmesine dayanan kataloglarda bağlam kaybı yaşanır. CinePick, film özetlerini ve kullanıcı tercihlerini aynı vektör uzayında buluşturarak anlamsal benzerliği yakalar ve önerinin neden yapıldığını şeffaf biçimde açıklar.
+                </p>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">04 //</span> Teknik Mimari</div>
+                <p>
+                  <strong>Java 21</strong> ve <strong>Spring Boot</strong> tabanlı backend, yerel <strong>ONNX</strong> modeli üzerinden ürettiği 384 boyutlu vektörleri <strong>PostgreSQL + pgvector</strong> içinde sorgular. Sık erişilen sonuçlar <strong>Redis</strong> ile önbelleklenir; <strong>Spring AI</strong> ise hibrit sıralama çıktısı için doğal dilde öneri açıklamaları üretir. Tüm servisler <strong>Docker</strong> üzerinde paketlenir.
+                </p>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">05 //</span> Öne Çıkan Özellikler</div>
+                <ul class="feature-list">
+                  <li>Yapay zekâ destekli film önerileri ve kullanıcı tercih analizi.</li>
+                  <li>pgvector üzerinde 384 boyutlu vektör tabanlı benzerlik araması.</li>
+                  <li>Vektör benzerliği ile tercih sinyallerini birleştiren hibrit öneri algoritması.</li>
+                  <li>Spring AI tabanlı, kişiselleştirilmiş LLM destekli öneri açıklamaları.</li>
+                  <li>18 filmden 2.050 filme genişletilmiş katalog üzerinde gerçekleştirilen performans ve yük testleri.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="spec-cell">
+              <div class="spec-cell-label"><span class="n">03 //</span> Kullanılan Teknolojiler</div>
+              <div class="tech-tokens">
+                <span class="tech-token">Java 21</span>
+                <span class="tech-token">Spring Boot</span>
+                <span class="tech-token">React</span>
+                <span class="tech-token">PostgreSQL</span>
+                <span class="tech-token">pgvector</span>
+                <span class="tech-token">Redis</span>
+                <span class="tech-token">Spring AI</span>
+                <span class="tech-token">ONNX</span>
+                <span class="tech-token">Docker</span>
+              </div>
+            </div>
+
+            <div class="meta-footer-strip">
+              <div class="meta-footer-cell">
+                <span class="mono-label">06 // Görsel</span>
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Yukarıda etkileşimli mimari sahne (ekran görüntüsü alanı hazır)</div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">07 // GitHub Bağlantısı</span>
+                <div style="font-size: 13px; margin-top: 4px;">
+                  <!-- DÜZENLENEBİLİR ALAN: CinePick repo URL'si -->
+                  <a href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer" style="color: var(--emerald);">github.com/Omerfaruk1609 (Düzenlenebilir) ↗</a>
+                </div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">08 // Mevcut Durum</span>
+                <!-- DÜZENLENEBİLİR ALAN: CinePick geliştirme durumu -->
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Geliştiriliyor · Veri kümesi ve yük testleri tamamlandı</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJE 02: BUYRUK (Asymmetric Left-Visual / Right-Engineering Split) -->
+          <article class="project-case js-reveal" id="proje-buyruk" data-categories="game ai">
+            <header class="case-head">
+              <div>
+                <div class="case-kicker">
+                  <span class="case-num">02 / 04</span>
+                  <span class="case-badge">Game Dev × LLM Engineering</span>
+                  <!-- DÜZENLENEBİLİR ALAN: BUYRUK mevcut geliştirme durumu -->
+                  <span class="case-status-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Durum: Aktif Geliştirme · Oyun İstemcisi &amp; AI Hattı
+                  </span>
+                </div>
+                <h3 class="case-title">BUYRUK</h3>
+                <p class="case-subtitle">AI-Powered Kingdom Management Game</p>
+              </div>
+
+              <div class="case-head-actions">
+                <!-- DÜZENLENEBİLİR ALAN: BUYRUK için kişisel fork veya ana ekip reposu bağlantısı -->
+                <a class="case-link" href="https://github.com/IleriProgramlamaProje/Game" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Deposu (Proje İstemcisi)</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </header>
+
+            <div class="split-left-layout">
+              <!-- 6. Görsel Alan (Sol Sütun) -->
+              <div class="visual-stage">
+                <!-- DÜZENLENEBİLİR ALAN: BUYRUK ekran görüntüsü eklemek için src="" doldurun -->
+                <img class="project-screenshot" src="" alt="BUYRUK krallık yönetimi oyun ve karar kartı mimarisi">
+                <div class="visual-svg-wrap">
+                  <svg class="diagram-svg" viewBox="0 0 540 360" role="img" aria-label="BUYRUK dört gösterge dengesi ve LLM fallback doğrulama döngüsü">
+                    <rect width="540" height="360" fill="#070B14"/>
+                    <!-- Four Kingdom Balances -->
+                    <text x="24" y="34" fill="#34D399" font-family="monospace" font-size="11">KRALLIK GÖSTERGE DENGESİ</text>
+                    <g font-family="monospace" font-size="11">
+                      <rect x="24" y="50" width="114" height="58" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                      <text x="36" y="74" fill="#EEF2F7">SENATO</text>
+                      <rect x="36" y="88" width="88" height="4" fill="rgba(218,228,245,0.12)"/>
+                      <rect x="36" y="88" width="54" height="4" fill="#34D399"/>
+
+                      <rect x="148" y="50" width="114" height="58" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                      <text x="160" y="74" fill="#EEF2F7">HALK</text>
+                      <rect x="160" y="88" width="88" height="4" fill="rgba(218,228,245,0.12)"/>
+                      <rect x="160" y="88" width="66" height="4" fill="#34D399"/>
+
+                      <rect x="272" y="50" width="114" height="58" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                      <text x="284" y="74" fill="#EEF2F7">HAZİNE</text>
+                      <rect x="284" y="88" width="88" height="4" fill="rgba(218,228,245,0.12)"/>
+                      <rect x="284" y="88" width="42" height="4" fill="#34D399"/>
+
+                      <rect x="396" y="50" width="120" height="58" fill="#0C1222" stroke="rgba(218,228,245,0.2)"/>
+                      <text x="408" y="74" fill="#EEF2F7">ORDU</text>
+                      <rect x="408" y="88" width="94" height="4" fill="rgba(218,228,245,0.12)"/>
+                      <rect x="408" y="88" width="60" height="4" fill="#34D399"/>
+                    </g>
+
+                    <!-- AI Pipeline & Fallback -->
+                    <text x="24" y="144" fill="#34D399" font-family="monospace" font-size="11">KART ÜRETİM &amp; GÜVENİLİRLİK HATTI</text>
+
+                    <rect x="24" y="162" width="220" height="72" fill="#111A2E" stroke="#34D399" stroke-opacity="0.5"/>
+                    <text x="38" y="186" fill="#34D399" font-family="monospace" font-size="10">BİRİNCİL YOL</text>
+                    <text x="38" y="208" fill="#EEF2F7" font-family="sans-serif" font-size="14" font-weight="600">Python · PyTorch · LLM</text>
+                    <text x="38" y="224" fill="#7C8BA6" font-family="monospace" font-size="10">Bağlama göre olay üretimi</text>
+
+                    <rect x="24" y="256" width="220" height="72" fill="#0C1222" stroke="rgba(218,228,245,0.22)" stroke-dasharray="4 3"/>
+                    <text x="38" y="280" fill="#A4B2C9" font-family="monospace" font-size="10">FALLBACK SİSTEMİ</text>
+                    <text x="38" y="302" fill="#EEF2F7" font-family="sans-serif" font-size="14" font-weight="600">Yerel Altın Deste</text>
+                    <text x="38" y="318" fill="#7C8BA6" font-family="monospace" font-size="10">Model yanıtı yoksa devreye girer</text>
+
+                    <line x1="244" y1="198" x2="292" y2="226" stroke="#34D399" stroke-width="1.5"/>
+                    <line x1="244" y1="292" x2="292" y2="262" stroke="rgba(218,228,245,0.4)" stroke-width="1.5"/>
+
+                    <rect x="294" y="188" width="222" height="118" fill="#0C1222" stroke="rgba(218,228,245,0.24)"/>
+                    <text x="310" y="214" fill="#34D399" font-family="monospace" font-size="10">KALİTE &amp; İSTEMCİ</text>
+                    <text x="310" y="238" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">Kart Doğrulama Katmanı</text>
+                    <text x="310" y="260" fill="#A4B2C9" font-family="monospace" font-size="11">Şema &amp; içerik kalite kontrolü</text>
+                    <text x="310" y="282" fill="#7C8BA6" font-family="monospace" font-size="11">Godot Oyun Döngüsü →</text>
+                  </svg>
+                  <div class="visual-caption">
+                    <span>06 // MİMARİ DİYAGRAMI — BUYRUK</span>
+                    <span>Sıfır kesinti: LLM + Kalite Kontrol + Fallback</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sağ Mühendislik Özeti -->
+              <div class="split-column">
+                <div class="spec-cell">
+                  <div class="spec-cell-label"><span class="n">01 //</span> Projenin Amacı</div>
+                  <p>
+                    Bir oyun projesi olmanın ötesinde, büyük dil modellerinin deterministik olmayan yapısını sıkı oyun mekanikleri ve durum yönetimiyle güvenli biçimde birleştiren bir mühendislik çalışması ortaya koymak.
+                  </p>
+                </div>
+
+                <div class="spec-cell">
+                  <div class="spec-cell-label"><span class="n">02 //</span> Çözdüğü Problem</div>
+                  <p>
+                    Oyun içi yapay zekâ entegrasyonlarında model gecikmesi, bozuk JSON çıktısı veya tutarsız içerik üretimi oynanışı kırabilir. BUYRUK, kart doğrulama ve kalite kontrol katmanının yanında, model erişilemediğinde anında çalışan yerel fallback destesiyle oyun akışını kesintisiz tutar.
+                  </p>
+                </div>
+
+                <div class="spec-cell" style="border-bottom: none;">
+                  <div class="spec-cell-label"><span class="n">04 //</span> Teknik Mimari</div>
+                  <p>
+                    <strong>Godot</strong> tabanlı oyun istemcisi; <strong>Senato, halk, hazine ve ordu</strong> göstergelerini takip ederek karar dalını yönetir. <strong>Python</strong> ve <strong>PyTorch</strong> tabanlı <strong>LLM Integration</strong> hattı mevcut oyun durumuna uygun olay kartları üretir; kart doğrulama süzgecinden geçmeyen veya zaman aşımına uğrayan istekler doğrudan fallback sistemine yönlendirilir.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="split-bottom-grid" style="border-top: 1px solid var(--line);">
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">05 //</span> Öne Çıkan Özellikler</div>
+                <ul class="feature-list">
+                  <li>Karar verme temelli krallık yönetimi ve seçimlere göre dallanan hikâye akışı.</li>
+                  <li>Senato, halk, hazine ve ordu dengelerini koruma üzerine kurulu durum mekaniği.</li>
+                  <li>Yapay zekâ destekli dinamik olay ve karar kartı üretimi.</li>
+                  <li>Model yanıtı alınamadığında oynanışı sürdüren fallback sistemi.</li>
+                  <li>Üretilen kartlar için şema doğrulama ve içerik kalite kontrol mekanizmaları.</li>
+                </ul>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">03 //</span> Kullanılan Teknolojiler</div>
+                <div class="tech-tokens">
+                  <span class="tech-token">Godot</span>
+                  <span class="tech-token">Python</span>
+                  <span class="tech-token">PyTorch</span>
+                  <span class="tech-token">LLM Integration</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="meta-footer-strip">
+              <div class="meta-footer-cell">
+                <span class="mono-label">06 // Görsel</span>
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Sol panelde sistem şeması (ekran görüntüsü slotu hazır)</div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">07 // GitHub Bağlantısı</span>
+                <div style="font-size: 13px; margin-top: 4px;">
+                  <a href="https://github.com/IleriProgramlamaProje/Game" target="_blank" rel="noopener noreferrer" style="color: var(--emerald);">github.com/IleriProgramlamaProje/Game ↗</a>
+                </div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">08 // Mevcut Durum</span>
+                <!-- DÜZENLENEBİLİR ALAN: BUYRUK geliştirme durumu -->
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Aktif geliştirme · İstemci &amp; yerel/canlı kart hattı</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJE 03: CAMPUSPASS (Reversed Right-Visual / Left-Dossier Split) -->
+          <article class="project-case js-reveal" id="proje-campuspass" data-categories="blockchain backend">
+            <header class="case-head">
+              <div>
+                <div class="case-kicker">
+                  <span class="case-num">03 / 04</span>
+                  <span class="case-badge">Smart Contracts · Testnet</span>
+                  <!-- DÜZENLENEBİLİR ALAN: CampusPass mevcut geliştirme durumu -->
+                  <span class="case-status-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Durum: Monad Testnet &amp; Test Doğrulaması Tamamlandı
+                  </span>
+                </div>
+                <h3 class="case-title">CampusPass</h3>
+                <p class="case-subtitle">Blockchain-Based Campus Application</p>
+              </div>
+
+              <div class="case-head-actions">
+                <!-- DÜZENLENEBİLİR ALAN: CampusPass GitHub depo URL'si -->
+                <a class="case-link" href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Deposu (Düzenlenebilir URL)</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </header>
+
+            <div class="split-right-layout">
+              <!-- Sol Dosya Sütunu -->
+              <div class="split-column">
+                <div class="spec-cell">
+                  <div class="spec-cell-label"><span class="n">01 //</span> Projenin Amacı</div>
+                  <p>
+                    Kampüs içi etkinlik oluşturma, kayıt ve katılım doğrulama süreçlerini merkeziyetsiz, denetlenebilir ve otomatik testlerle güvence altına alınmış akıllı sözleşmeler üzerine taşımak.
+                  </p>
+                </div>
+
+                <div class="spec-cell">
+                  <div class="spec-cell-label"><span class="n">02 //</span> Çözdüğü Problem</div>
+                  <p>
+                    Geleneksel kampüs etkinlik kayıtlarında sahte katılım beyanı ve parçalı doğrulama sorunları ortaya çıkabilir. CampusPass, zincir üstü akıllı sözleşme kuralları sayesinde kayıt durumunu ve katılım hakkını şeffaf biçimde doğrular.
+                  </p>
+                </div>
+
+                <div class="spec-cell" style="border-bottom: none;">
+                  <div class="spec-cell-label"><span class="n">04 //</span> Teknik Mimari</div>
+                  <p>
+                    <strong>React</strong>, <strong>TypeScript</strong> ve <strong>Vite</strong> ile oluşturulan istemci arayüzü, <strong>Ethers.js</strong> aracılığıyla <strong>Monad Testnet</strong> üzerinde çalışan <strong>Solidity</strong> akıllı sözleşmeleriyle haberleşir. Sözleşme mantığı <strong>Hardhat</strong> geliştirme ortamında derlenir ve otomatik test paketleriyle doğrulanır.
+                  </p>
+                  <div class="mocha-callout">
+                    Test Doğrulaması: 12 Mocha testiyle doğrulanmış geliştirme süreci.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sağ Görsel Alan -->
+              <div class="visual-stage">
+                <!-- DÜZENLENEBİLİR ALAN: CampusPass ekran görüntüsü eklemek için src="" doldurun -->
+                <img class="project-screenshot" src="" alt="CampusPass blockchain tabanlı kampüs uygulaması mimarisi">
+                <div class="visual-svg-wrap">
+                  <svg class="diagram-svg" viewBox="0 0 540 350" role="img" aria-label="CampusPass akıllı sözleşme ve Monad Testnet mimarisi">
+                    <rect width="540" height="350" fill="#070B14"/>
+                    <text x="24" y="34" fill="#34D399" font-family="monospace" font-size="11">ZİNCİR ÜSTÜ DOĞRULAMA KATMANI</text>
+
+                    <!-- Frontend -->
+                    <rect x="24" y="54" width="492" height="72" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                    <text x="42" y="80" fill="#34D399" font-family="monospace" font-size="10">İSTEMCİ ARAYÜZÜ</text>
+                    <text x="42" y="104" fill="#EEF2F7" font-family="sans-serif" font-size="16" font-weight="600">React + TypeScript + Vite</text>
+                    <text x="348" y="96" fill="#A4B2C9" font-family="monospace" font-size="11">Ethers.js RPC</text>
+
+                    <line x1="270" y1="126" x2="270" y2="156" stroke="#34D399" stroke-width="1.5"/>
+                    <polygon points="265,154 270,164 275,154" fill="#34D399"/>
+
+                    <!-- Smart Contract -->
+                    <rect x="24" y="166" width="246" height="148" fill="#111A2E" stroke="#34D399" stroke-opacity="0.55"/>
+                    <text x="40" y="192" fill="#34D399" font-family="monospace" font-size="10">AKILLI SÖZLEŞMELER</text>
+                    <text x="40" y="218" fill="#EEF2F7" font-family="sans-serif" font-size="16" font-weight="600">Solidity</text>
+                    <text x="40" y="242" fill="#A4B2C9" font-family="monospace" font-size="11">Etkinlik &amp; Kayıt</text>
+                    <text x="40" y="262" fill="#A4B2C9" font-family="monospace" font-size="11">Katılım Doğrulama</text>
+                    <text x="40" y="290" fill="#34D399" font-family="monospace" font-size="11">Monad Testnet</text>
+
+                    <!-- Hardhat / Mocha -->
+                    <rect x="286" y="166" width="230" height="148" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                    <text x="302" y="192" fill="#34D399" font-family="monospace" font-size="10">OTOMATİK TEST ALTYAPISI</text>
+                    <text x="302" y="218" fill="#EEF2F7" font-family="sans-serif" font-size="16" font-weight="600">Hardhat + Mocha</text>
+                    <rect x="302" y="238" width="198" height="56" fill="#070B14" stroke="rgba(52,211,153,0.35)"/>
+                    <text x="316" y="262" fill="#34D399" font-family="monospace" font-size="13" font-weight="600">12 Mocha Testi</text>
+                    <text x="316" y="280" fill="#7C8BA6" font-family="monospace" font-size="10">Doğrulanmış sözleşme akışı</text>
+                  </svg>
+                  <div class="visual-caption">
+                    <span>06 // SİSTEM ŞEMASI — CAMPUSPASS</span>
+                    <span>Monad Testnet · 12 Mocha Testi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="split-bottom-grid" style="border-top: 1px solid var(--line);">
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">05 //</span> Öne Çıkan Özellikler</div>
+                <ul class="feature-list">
+                  <li>Blockchain tabanlı kampüs etkinlik ve doğrulama uygulaması.</li>
+                  <li>Monad Testnet entegrasyonu ile düşük maliyetli test ağı işlemleri.</li>
+                  <li>Solidity akıllı sözleşmeleriyle kurallara bağlı katılım yönetimi.</li>
+                  <li>12 Mocha testiyle doğrulanmış otomatik test altyapısı.</li>
+                </ul>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">03 //</span> Kullanılan Teknolojiler</div>
+                <div class="tech-tokens">
+                  <span class="tech-token">React</span>
+                  <span class="tech-token">TypeScript</span>
+                  <span class="tech-token">Vite</span>
+                  <span class="tech-token">Solidity</span>
+                  <span class="tech-token">Hardhat</span>
+                  <span class="tech-token">Ethers.js</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="meta-footer-strip">
+              <div class="meta-footer-cell">
+                <span class="mono-label">06 // Görsel</span>
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Sağ panelde zincir &amp; test mimarisi (ekran görüntüsü slotu hazır)</div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">07 // GitHub Bağlantısı</span>
+                <div style="font-size: 13px; margin-top: 4px;">
+                  <!-- DÜZENLENEBİLİR ALAN: CampusPass repo URL'si -->
+                  <a href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer" style="color: var(--emerald);">github.com/Omerfaruk1609 (Düzenlenebilir) ↗</a>
+                </div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">08 // Mevcut Durum</span>
+                <!-- DÜZENLENEBİLİR ALAN: CampusPass geliştirme durumu -->
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Monad Testnet entegre · 12 Mocha testi ile doğrulandı</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJE 04: KINTSUGITEXT (Horizontal Pipeline Band + 3-Column Spec) -->
+          <article class="project-case js-reveal" id="proje-kintsugitext" data-categories="ai backend">
+            <header class="case-head">
+              <div>
+                <div class="case-kicker">
+                  <span class="case-num">04 / 04</span>
+                  <span class="case-badge">Turkish NLP · Content Safety</span>
+                  <!-- DÜZENLENEBİLİR ALAN: KintsugiText mevcut geliştirme durumu -->
+                  <span class="case-status-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Durum: API &amp; Hibrit Sınıflandırma Çekirdeği
+                  </span>
+                </div>
+                <h3 class="case-title">KintsugiText</h3>
+                <p class="case-subtitle">Turkish NLP &amp; Content Moderation</p>
+              </div>
+
+              <div class="case-head-actions">
+                <!-- DÜZENLENEBİLİR ALAN: KintsugiText GitHub depo URL'si -->
+                <a class="case-link" href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Deposu (Düzenlenebilir URL)</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </header>
+
+            <!-- Yatay NLP İşleme Hattı Görseli -->
+            <div class="visual-stage kintsugi-band" style="min-height: 240px;">
+              <!-- DÜZENLENEBİLİR ALAN: KintsugiText ekran görüntüsü eklemek için src="" doldurun -->
+              <img class="project-screenshot" src="" alt="KintsugiText Türkçe NLP ve içerik moderasyon hattı">
+              <div class="visual-svg-wrap">
+                <svg class="diagram-svg" viewBox="0 0 1160 190" role="img" aria-label="KintsugiText Türkçe metin sınıflandırma ve hibrit moderasyon akışı">
+                  <rect width="1160" height="190" fill="#070B14"/>
+
+                  <rect x="24" y="42" width="210" height="106" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                  <text x="40" y="68" fill="#34D399" font-family="monospace" font-size="10">01 // GİRDİ</text>
+                  <text x="40" y="94" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">Türkçe Metin Akışı</text>
+                  <text x="40" y="118" fill="#7C8BA6" font-family="monospace" font-size="11">FastAPI JSON İsteği</text>
+
+                  <line x1="234" y1="95" x2="294" y2="95" stroke="#34D399" stroke-width="1.5"/>
+                  <polygon points="294,90 304,95 294,100" fill="#34D399"/>
+
+                  <rect x="306" y="42" width="230" height="106" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                  <text x="322" y="68" fill="#34D399" font-family="monospace" font-size="10">02 // ÖZNİTELİK ÇIKARIMI</text>
+                  <text x="322" y="94" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">TF-IDF Vektörleştirme</text>
+                  <text x="322" y="118" fill="#7C8BA6" font-family="monospace" font-size="11">scikit-learn pipeline</text>
+
+                  <line x1="536" y1="95" x2="596" y2="95" stroke="#34D399" stroke-width="1.5"/>
+                  <polygon points="596,90 606,95 596,100" fill="#34D399"/>
+
+                  <rect x="608" y="30" width="250" height="130" fill="#111A2E" stroke="#34D399" stroke-opacity="0.55"/>
+                  <text x="624" y="56" fill="#34D399" font-family="monospace" font-size="10">03 // HİBRİT DEĞERLENDİRME</text>
+                  <text x="624" y="82" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">Logistic Regression</text>
+                  <text x="624" y="106" fill="#A4B2C9" font-family="monospace" font-size="11">+ Kural Tabanlı Kontroller</text>
+                  <text x="624" y="128" fill="#7C8BA6" font-family="monospace" font-size="10">Düşük gecikmeli ML + kural katmanı</text>
+
+                  <line x1="858" y1="95" x2="918" y2="95" stroke="#34D399" stroke-width="1.5"/>
+                  <polygon points="918,90 928,95 918,100" fill="#34D399"/>
+
+                  <rect x="930" y="42" width="206" height="106" fill="#0C1222" stroke="rgba(218,228,245,0.22)"/>
+                  <text x="946" y="68" fill="#34D399" font-family="monospace" font-size="10">04 // KARAR ÇIKTISI</text>
+                  <text x="946" y="94" fill="#EEF2F7" font-family="sans-serif" font-size="15" font-weight="600">Moderasyon Kararı</text>
+                  <text x="946" y="118" fill="#7C8BA6" font-family="monospace" font-size="11">Sınıf etiketi &amp; güven skoru</text>
+                </svg>
+                <div class="visual-caption">
+                  <span>06 // BORU HATTI ŞEMASI — KINTSUGITEXT</span>
+                  <span>Python · FastAPI · TF-IDF · Logistic Regression + Hibrit Kural Katmanı</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="kintsugi-3col">
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">01 //</span> Projenin Amacı</div>
+                <p>
+                  Türkçe metinleri hızlı, yorumlanabilir ve servis edilebilir bir makine öğrenmesi hattıyla sınıflandırarak içerik güvenliği ve moderasyon süreçlerini otomatikleştirmek.
+                </p>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">02 //</span> Çözdüğü Problem</div>
+                <p>
+                  Türkçenin eklemeli yapısı nedeniyle yalnızca sabit kelime listeleriyle moderasyon yapmak yetersiz kalır; ağır modeller ise her senaryoda pratik değildir. KintsugiText, istatistiksel metin sınıflandırmayı kural tabanlı kontrollerle birleştirilebilir bir mimaride sunar.
+                </p>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">04 //</span> Teknik Mimari</div>
+                <p>
+                  <strong>Python</strong> ve <strong>FastAPI</strong> ile sunulan servis; gelen Türkçe metni <strong>scikit-learn</strong> tabanlı <strong>TF-IDF</strong> vektörlerine dönüştürür ve <strong>Logistic Regression</strong> sınıflandırıcısı ile değerlendirir. Çıktı, ek kural tabanlı güvenlik filtreleriyle birleştirilebilecek modüler bir hibrit yapı sunar.
+                </p>
+              </div>
+            </div>
+
+            <div class="kintsugi-2col">
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">05 //</span> Öne Çıkan Özellikler</div>
+                <ul class="feature-list">
+                  <li>Türkçe metin sınıflandırma odaklı hafif ve hızlı çıkarım hattı.</li>
+                  <li>İçerik güvenliği ve moderasyon kararları için API tabanlı servis yapısı.</li>
+                  <li>TF-IDF ve Logistic Regression ile makine öğrenmesi tabanlı değerlendirme.</li>
+                  <li>Deterministik kural tabanlı kontrollerle birleştirilebilen hibrit mimari.</li>
+                </ul>
+              </div>
+
+              <div class="spec-cell">
+                <div class="spec-cell-label"><span class="n">03 //</span> Kullanılan Teknolojiler</div>
+                <div class="tech-tokens">
+                  <span class="tech-token">Python</span>
+                  <span class="tech-token">FastAPI</span>
+                  <span class="tech-token">scikit-learn</span>
+                  <span class="tech-token">TF-IDF</span>
+                  <span class="tech-token">Logistic Regression</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="meta-footer-strip">
+              <div class="meta-footer-cell">
+                <span class="mono-label">06 // Görsel</span>
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Üst bantta NLP boru hattı şeması (ekran görüntüsü slotu hazır)</div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">07 // GitHub Bağlantısı</span>
+                <div style="font-size: 13px; margin-top: 4px;">
+                  <!-- DÜZENLENEBİLİR ALAN: KintsugiText repo URL'si -->
+                  <a href="https://github.com/Omerfaruk1609?tab=repositories" target="_blank" rel="noopener noreferrer" style="color: var(--emerald);">github.com/Omerfaruk1609 (Düzenlenebilir) ↗</a>
+                </div>
+              </div>
+              <div class="meta-footer-cell">
+                <span class="mono-label">08 // Mevcut Durum</span>
+                <!-- DÜZENLENEBİLİR ALAN: KintsugiText geliştirme durumu -->
+                <div style="font-size: 13px; color: var(--ink-secondary); margin-top: 4px;">Hibrit mimari hazır · Geliştirme devam ediyor</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. TEKNİK YETKİNLİKLER -->
+    <section class="section-block" id="yetkinlikler" aria-labelledby="yetkinlikler-title">
+      <div class="container">
+        <div class="skills-intro-row js-reveal">
+          <div>
+            <div class="section-index">03 // TEKNİK YETKİNLİKLER</div>
+            <h2 class="section-title" id="yetkinlikler-title">Kullandığım <em>yığın</em> ve araçlar.</h2>
+          </div>
+          <p class="mono-label" style="max-width: 40ch; line-height: 1.7;">
+            Satır üzerine gelindiğinde ilgili mühendislik alanı öne çıkar; sahte seviye çubukları yerine gerçek proje bağlamı gösterilir.
+          </p>
+        </div>
+
+        <div class="skills-ledger js-reveal">
+          <div class="skill-row" data-projects="proje-cinepick proje-buyruk proje-campuspass proje-kintsugitext">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">01</span>
+              <span class="skill-cat-name">Programming</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">C#</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">TypeScript</span>
+              <span class="skill-chip">Solidity</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>Tüm projeler &amp; sistem temeli</strong>
+            </div>
+          </div>
+
+          <div class="skill-row" data-projects="proje-cinepick proje-kintsugitext">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">02</span>
+              <span class="skill-cat-name">Backend</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">Spring Boot</span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">Node.js</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>CinePick · KintsugiText</strong>
+            </div>
+          </div>
+
+          <div class="skill-row" data-projects="proje-cinepick proje-campuspass">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">03</span>
+              <span class="skill-cat-name">Frontend</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">HTML</span>
+              <span class="skill-chip">CSS</span>
+              <span class="skill-chip">Vite</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>CinePick · CampusPass</strong>
+            </div>
+          </div>
+
+          <div class="skill-row" data-projects="proje-cinepick">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">04</span>
+              <span class="skill-cat-name">Database</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">PostgreSQL</span>
+              <span class="skill-chip">Redis</span>
+              <span class="skill-chip">pgvector</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>CinePick (Vektör &amp; Cache)</strong>
+            </div>
+          </div>
+
+          <div class="skill-row" data-projects="proje-cinepick proje-buyruk proje-kintsugitext">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">05</span>
+              <span class="skill-cat-name">AI &amp; ML</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">scikit-learn</span>
+              <span class="skill-chip">TF-IDF</span>
+              <span class="skill-chip">Logistic Regression</span>
+              <span class="skill-chip">ONNX</span>
+              <span class="skill-chip">Embedding Models</span>
+              <span class="skill-chip">LLM Integration</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>CinePick · BUYRUK · KintsugiText</strong>
+            </div>
+          </div>
+
+          <div class="skill-row" data-projects="proje-cinepick proje-campuspass">
+            <div class="skill-cat">
+              <span class="skill-cat-idx">06</span>
+              <span class="skill-cat-name">Tools</span>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Hardhat</span>
+            </div>
+            <div class="skill-usage">
+              Kullanım alanı
+              <strong>Dağıtım · Test · Sürüm Kontrol</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. DENEYİM VE TOPLULUK -->
+    <section class="section-block" id="deneyim" aria-labelledby="deneyim-title">
+      <div class="container">
+        <div class="js-reveal">
+          <div class="section-index">04 // DENEYİM VE TOPLULUK</div>
+          <h2 class="section-title" id="deneyim-title">Sorumluluk, organizasyon ve <em>ekip</em> çalışması.</h2>
+        </div>
+
+        <div class="exp-grid js-reveal">
+          <article class="exp-entry">
+            <div>
+              <div class="exp-top">
+                <span class="exp-type">01 // Öğrenci Topluluğu Liderliği</span>
+                <span class="exp-period">Gazi Üniversitesi</span>
+              </div>
+              <h3 class="exp-org">ACM Gazi</h3>
+              <p class="exp-role">Sosyal Medya Komitesi Başkanı</p>
+              <p class="exp-desc">
+                Üniversite içi teknik etkinliklerin ve topluluk çalışmalarının görünürlüğünü artırmak için iletişim takvimini planlıyor, ekip üyeleri arasındaki görev dağılımını koordine ediyorum. Teknik ekiplerle tasarım ve iletişim süreçlerini aynı masa etrafında buluşturmak; zaman yönetimi, net ifade ve ortak sorumluluk alma kaslarımı sürekli güçlendiriyor.
+              </p>
+            </div>
+            <div class="exp-pillars">
+              <span>Ekip Koordinasyonu</span>
+              <span>İletişim Planlaması</span>
+              <span>Topluluk Organizasyonu</span>
+            </div>
+          </article>
+
+          <article class="exp-entry">
+            <div>
+              <div class="exp-top">
+                <span class="exp-type">02 // Kamu Kurumu Deneyimi</span>
+                <span class="exp-period">Temmuz 2026 – Devam</span>
+              </div>
+              <h3 class="exp-org">Diyanet İşleri Başkanlığı</h3>
+              <p class="exp-role">Kamu personeli</p>
+              <p class="exp-desc">
+                Kurumsal işleyiş içinde düzenli raporlama, görev takibi ve ekip içi iş birliği gerektiren sorumluluklar üstleniyorum. Kamu kurumu disiplini içinde çalışmak; süreçlere uyum sağlama, güvenilir teslimat alışkanlığı ve çok paydaşlı iletişim konularında somut bir çalışma zemini sunuyor.
+              </p>
+            </div>
+            <div class="exp-pillars">
+              <span>Kurumsal Disiplin</span>
+              <span>Süreç Takibi</span>
+              <span>Ekip İçi İş Birliği</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. İLETİŞİM -->
+    <section class="section-block" id="iletisim" aria-labelledby="iletisim-title" style="border-bottom: 1px solid var(--line);">
+      <div class="container contact-layout">
+        <div class="js-reveal">
+          <div class="section-index">05 // İLETİŞİM</div>
+          <h2 class="contact-title" id="iletisim-title">
+            Bir fikrin mi var?<br>
+            <em>Konuşalım.</em>
+          </h2>
+          <p class="contact-lead">
+            Backend mimarisi, yapay zekâ entegrasyonları veya ortak mühendislik projeleri üzerine konuşmak için aşağıdaki kanallardan ulaşabilirsiniz. Doğrulanmamış iletişim alanları bilerek boş bırakılmıştır ve doğrudan düzenlenebilir durumdadır.
+          </p>
+          <a class="btn-primary" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">
+            <span>GitHub'da İncele</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="js-reveal">
+          <div class="contact-ledger">
+            <!-- Doğrulanmış GitHub Bağlantısı -->
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">GitHub (Aktif)</span>
+                <a class="contact-row-val" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">
+                  https://github.com/Omerfaruk1609
+                </a>
+              </div>
+              <div class="contact-row-actions">
+                <button class="mini-btn" id="copyGithubBtn" type="button" data-copy="https://github.com/Omerfaruk1609">
+                  Bağlantıyı kopyala
+                </button>
+                <a class="mini-btn" href="https://github.com/Omerfaruk1609" target="_blank" rel="noopener noreferrer">Aç ↗</a>
+              </div>
+            </div>
+
+            <!-- DÜZENLENEBİLİR ALAN: E-posta adresi -->
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">E-posta</span>
+                <span class="contact-row-val is-editable">
+                  <!-- DÜZENLENEBİLİR ALAN: E-posta adresi buraya mailto: bağlantısı olarak eklenebilir -->
+                  Düzenlenebilir alan — e-posta adresi eklenecek
+                </span>
+              </div>
+              <span class="editable-tag">Düzenlenebilir</span>
+            </div>
+
+            <!-- DÜZENLENEBİLİR ALAN: LinkedIn profili -->
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">LinkedIn</span>
+                <span class="contact-row-val is-editable">
+                  <!-- DÜZENLENEBİLİR ALAN: LinkedIn profil URL'si buraya eklenebilir -->
+                  Düzenlenebilir alan — LinkedIn profili eklenecek
+                </span>
+              </div>
+              <span class="editable-tag">Düzenlenebilir</span>
+            </div>
+
+            <!-- DÜZENLENEBİLİR ALAN: Diğer iletişim / CV bağlantısı -->
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">Diğer / CV</span>
+                <span class="contact-row-val is-editable">
+                  <!-- DÜZENLENEBİLİR ALAN: İsteğe bağlı CV veya ek bağlantı -->
+                  Düzenlenebilir alan — isteğe bağlı bağlantı
+                </span>
+              </div>
+              <span class="editable-tag">Düzenlenebilir</span>
+            </div>
+          </div>
+
+          <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Ömer Faruk Kara · Gazi Üniversitesi Bilgisayar Mühendisliği</span>
+      <span>Merakla başlar. Kodla şekillenir.</span>
+      <a class="footer-top" href="#hero">Yukarı çık ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Scroll Progress Bar
+      const scrollProgress = document.getElementById('scrollProgress');
+      const updateScrollProgress = () => {
+        if (!scrollProgress) return;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        scrollProgress.style.transform = `scaleX(${ratio})`;
+      };
+      window.addEventListener('scroll', updateScrollProgress, { passive: true });
+      updateScrollProgress();
+
+      // 2. Active Navigation Link Tracking
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      const trackedSections = navLinks
+        .map((link) => document.querySelector(link.getAttribute('href')))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && trackedSections.length) {
+        const navObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const targetHref = `#${entry.target.id}`;
+              navLinks.forEach((link) => {
+                if (link.getAttribute('href') === targetHref) {
+                  link.setAttribute('aria-current', 'true');
+                } else {
+                  link.removeAttribute('aria-current');
+                }
+              });
+            });
+          },
+          { rootMargin: '-35% 0px -55% 0px', threshold: 0.01 }
+        );
+        trackedSections.forEach((sec) => navObserver.observe(sec));
+      }
+
+      // 3. Accessible Mobile Navigation Drawer
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const setDrawerOpen = (open) => {
+        if (!menuToggle || !mobileDrawer) return;
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Gezinme menüsünü kapat' : 'Gezinme menüsünü aç');
+        mobileDrawer.hidden = !open;
+        mobileDrawer.classList.toggle('is-open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      };
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          setDrawerOpen(!isOpen);
+        });
+
+        mobileDrawer.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => setDrawerOpen(false));
+        });
+
+        window.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+            setDrawerOpen(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      // 4. Progressive Scroll Reveal
+      const revealTargets = document.querySelectorAll('.js-reveal');
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        revealTargets.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const revealObserver = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealTargets.forEach((el) => revealObserver.observe(el));
+      }
+
+      // 5. Project Category Filters
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      const projectCases = Array.from(document.querySelectorAll('.project-case'));
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter || 'all';
+          filterButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+
+          projectCases.forEach((article) => {
+            const cats = (article.dataset.categories || '').split(/\s+/);
+            const show = filter === 'all' || cats.includes(filter);
+            article.classList.toggle('is-hidden', !show);
+            if (show) article.classList.add('is-visible');
+          });
+        });
+      });
+
+      // 6. Skill Row -> Related Project Cross-Highlight
+      const skillRows = Array.from(document.querySelectorAll('.skill-row'));
+      skillRows.forEach((row) => {
+        const targetIds = (row.dataset.projects || '').split(/\s+/).filter(Boolean);
+        const setHighlight = (active) => {
+          targetIds.forEach((id) => {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('is-highlighted', active);
+          });
+        };
+        row.addEventListener('mouseenter', () => setHighlight(true));
+        row.addEventListener('mouseleave', () => setHighlight(false));
+      });
+
+      // 7. Resilient Screenshot Fallback (never breaks if src is empty or fails to load)
+      document.querySelectorAll('.visual-stage').forEach((stage) => {
+        const img = stage.querySelector('img.project-screenshot');
+        if (!img) {
+          stage.classList.add('is-fallback');
+          return;
+        }
+        const rawSrc = (img.getAttribute('src') || '').trim();
+        if (!rawSrc) {
+          stage.classList.add('is-fallback');
+          return;
+        }
+        img.addEventListener('error', () => stage.classList.add('is-fallback'));
+        if (img.complete && img.naturalWidth === 0) {
+          stage.classList.add('is-fallback');
+        }
+      });
+
+      // 8. Copy GitHub URL Feedback
+      const copyBtn = document.getElementById('copyGithubBtn');
+      const copyFeedback = document.getElementById('copyFeedback');
+      if (copyBtn && copyFeedback) {
+        copyBtn.addEventListener('click', async () => {
+          const text = copyBtn.dataset.copy || 'https://github.com/Omerfaruk1609';
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(text);
+            } else {
+              const temp = document.createElement('textarea');
+              temp.value = text;
+              temp.setAttribute('readonly', '');
+              temp.style.position = 'absolute';
+              temp.style.left = '-9999px';
+              document.body.appendChild(temp);
+              temp.select();
+              document.execCommand('copy');
+              document.body.removeChild(temp);
+            }
+            copyFeedback.textContent = `Kopyalandı: ${text}`;
+          } catch {
+            copyFeedback.textContent = `GitHub adresi: ${text}`;
+          }
+          window.setTimeout(() => {
+            copyFeedback.textContent = '';
+          }, 3500);
+        });
+      }
+
+      // 9. Hero Precision Coordinate Grid & Orthogonal Signal Pulses
+      const canvas = document.getElementById('heroCanvas');
+      const heroSection = document.getElementById('hero');
+      if (canvas && heroSection) {
+        const ctx = canvas.getContext('2d');
+        if (ctx) {
+          let width = 0;
+          let height = 0;
+          let dpr = 1;
+          let rafId = null;
+          let isVisible = true;
+          const step = 56;
+          const pulses = Array.from({ length: 7 }, (_, i) => ({
+            horizontal: i % 2 === 0,
+            track: 2 + i * 2,
+            pos: (i * 190) % 900,
+            speed: 0.45 + (i % 3) * 0.22,
+            len: 90 + (i % 3) * 35
+          }));
+
+          const resizeCanvas = () => {
+            const rect = heroSection.getBoundingClientRect();
+            dpr = Math.min(window.devicePixelRatio || 1, 2);
+            width = Math.max(300, Math.floor(rect.width));
+            height = Math.max(300, Math.floor(rect.height));
+            canvas.width = Math.floor(width * dpr);
+            canvas.height = Math.floor(height * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          };
+
+          const drawFrame = () => {
+            ctx.clearRect(0, 0, width, height);
+
+            // Subtle architectural grid
+            ctx.strokeStyle = 'rgba(218, 228, 245, 0.045)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            for (let x = step; x < width; x += step) {
+              ctx.moveTo(x + 0.5, 0);
+              ctx.lineTo(x + 0.5, height);
+            }
+            for (let y = step; y < height; y += step) {
+              ctx.moveTo(0, y + 0.5);
+              ctx.lineTo(width, y + 0.5);
+            }
+            ctx.stroke();
+
+            // Intersection crosshairs
+            ctx.fillStyle = 'rgba(52, 211, 153, 0.14)';
+            for (let x = step * 2; x < width; x += step * 3) {
+              for (let y = step * 2; y < height; y += step * 3) {
+                ctx.fillRect(x - 1, y - 1, 2, 2);
+              }
+            }
+
+            if (!reducedMotion) {
+              pulses.forEach((p) => {
+                p.pos += p.speed;
+                if (p.horizontal) {
+                  const y = ((p.track * step) % Math.max(step, height - step)) + 0.5;
+                  if (p.pos - p.len > width) p.pos = -20;
+                  const grad = ctx.createLinearGradient(p.pos - p.len, y, p.pos, y);
+                  grad.addColorStop(0, 'rgba(52, 211, 153, 0)');
+                  grad.addColorStop(1, 'rgba(52, 211, 153, 0.35)');
+                  ctx.strokeStyle = grad;
+                  ctx.beginPath();
+                  ctx.moveTo(p.pos - p.len, y);
+                  ctx.lineTo(p.pos, y);
+                  ctx.stroke();
+                } else {
+                  const x = ((p.track * step) % Math.max(step, width - step)) + 0.5;
+                  if (p.pos - p.len > height) p.pos = -20;
+                  const grad = ctx.createLinearGradient(x, p.pos - p.len, x, p.pos);
+                  grad.addColorStop(0, 'rgba(52, 211, 153, 0)');
+                  grad.addColorStop(1, 'rgba(52, 211, 153, 0.3)');
+                  ctx.strokeStyle = grad;
+                  ctx.beginPath();
+                  ctx.moveTo(x, p.pos - p.len);
+                  ctx.lineTo(x, p.pos);
+                  ctx.stroke();
+                }
+              });
+            }
+          };
+
+          const tick = () => {
+            if (!isVisible || document.hidden || reducedMotion) {
+              rafId = null;
+              return;
+            }
+            drawFrame();
+            rafId = window.requestAnimationFrame(tick);
+          };
+
+          const startLoop = () => {
+            if (!rafId && !reducedMotion && isVisible && !document.hidden) {
+              rafId = window.requestAnimationFrame(tick);
+            }
+          };
+
+          resizeCanvas();
+          drawFrame();
+
+          window.addEventListener('resize', () => {
+            resizeCanvas();
+            drawFrame();
+          });
+
+          if ('IntersectionObserver' in window) {
+            const heroObs = new IntersectionObserver(
+              (entries) => {
+                isVisible = entries[0]?.isIntersecting ?? true;
+                if (isVisible) startLoop();
+              },
+              { threshold: 0.05 }
+            );
+            heroObs.observe(heroSection);
+          }
+
+          document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) startLoop();
+          });
+
+          startLoop();
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
